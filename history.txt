@@ -1,0 +1,647 @@
+    1  cd ~/advdb
+    2  npm install mongosh
+    3  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+    4  nano install_mongosh.sh
+    5  bash install_mongosh.sh
+    6  ls
+    7  bash install_mongosh.sh
+    8  nano install_mongosh.sh
+    9  bash install_mongosh.sh
+   10  mongosh "mongodb+srv://cluster0.xxxxx.mongodb.net/" --apiVersion 1 --username YOURUSER
+   11  qxGf4tMvNcJhZVRH
+   12  mongosh "mongodb+srv://cluster0.xxxxx.mongodb.net/" --apiVersion 1 --username YOURUSER
+   13  mongodb+srv://x00228540_db_user:<db_password>@cluster0.4gikw4c.mongodb.net/
+   14  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+   15  curl icanhazip.com
+   16  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+   17  mongosh
+   18  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+   19  ls -l ~/advdb/mydatabases.txt
+   20  cloudshell download ~/advdb/mydatabases.txt
+   21  use moviesdb
+   22  cd ~/advdb
+   23  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+   24  cloudshell download ~/advdb/mydatabases.txt
+   25  ls
+   26  cd devops
+   27  ls
+   28  mkdir week3
+   29  cd week3
+   30  git status
+   31  cs ..
+   32  cd ..
+   33  cd week1
+   34  git status
+   35  histry
+   36  history
+   37  git pull
+   38  git status
+   39  git checkout -b cr101
+   40  nano cr101.sh
+   41  cat cr101.sh
+   42  git ad .
+   43  git add .
+   44  git commit -m "New branch"
+   45  git push 
+   46  git push --set-upstream origin cr101
+   47  git checkout -b cr102
+   48  git add .
+   49  git commit -m "another new branch"
+   50  nano cr102.sh
+   51  git add .
+   52  git commit -m "another new branch"
+   53  git push --set-upstream origin cr102
+   54  cd devops
+   55  ls
+   56  cd week1
+   57  ls
+   58  git pull
+   59  ls
+   60  nano hello.sh
+   61  ls
+   62  cd devips
+   63  cd devops
+   64  ls
+   65  cd week3
+   66  ls
+   67  cd ..
+   68  cd week2
+   69  ls
+   70  cat hellow.sh
+   71  cd ..
+   72  cd week1
+   73  ls
+   74  cat hellow.sh
+   75  git pull
+   76  cat hellw.sh
+   77  cat cr101.sh
+   78  nano cr101.sh
+   79  git pull
+   80  ls -la
+   81  git status
+   82  git checkout main
+   83  git pull
+   84  cat hellow.sh
+   85  nano hellow.sh
+   86  git add .
+   87  git commit -m "Fixed"
+   88  git push
+   89  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+   90  ls
+   91  ./installmangodb.sh
+   92  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+   93  curl -s 
+   94  curl -s https://api.ipify.org
+   95  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+   96  ls
+   97  ./isntallmangodb.sh
+   98  ./installmangodb.sh
+   99  ipconfig
+  100  curl -s https://api.ipify.org
+  101  ./installmangodb.sh
+  102  nano customers.js
+  103  cat customers.js 
+  104  cat lab7_mogodb.txt 
+  105  nano lab7_mogodb.txt 
+  106  cat lab7_mogodb.txt 
+  107  cat lab7_mogodb.txt
+  108  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+  109  ls
+  110  cd devops
+  111  git clone https://github.com/ivaggn/devsopsProject.git
+  112  mkdir project
+  113  cd project
+  114  git remote add origin https://github.com/ivaggn/devsopsProject.git
+  115  cd ~/devops
+  116  git clone https://github.com/ivaggn/devsopsProject.git
+  117  cd devsopsProject
+  118  cp ~/devops/project/count*.sh .
+  119  git remote -v
+  120  for i in $(seq 1 9); do   printf '#!/bin/bash\necho %d\nbash "$(dirname "$0")/count%d.sh"\n' "$i" "$((i+1))" > "count$i.sh"; done
+  121  printf '#!/bin/bash\necho 10\n' > count10.sh
+  122  chmod +x count*.sh
+  123  ls  
+  124  bash count1.sh
+  125  git add .
+  126  git commit -m "add count1-count10 scripts"
+  127  git push
+  128  cd ~/devops/devsopsProject
+  129  git pull
+  130  sed -i 's/echo 10/echo TEN/' count10.sh
+  131  bash count1.sh 
+  132  git add count10.sh
+  133  git commit -m "count10 echoes TEN, fixes #12"
+  134  git push
+  135  git pull
+  136  sed -i 's/echo 10/echo TEN/' count10.sh
+  137  bash count1.sh
+  138  git add count10.sh
+  139  git commit -m "count10 echoes TEN, fixes #12"
+  140  git commit --allow-empty -m "fixes #12"
+  141  git push
+  142  cd ~/devops
+  143  git clone https://github.com/pearse1104/X00228540.git
+  144  cd X00228540
+  145  echo "hello blah blah my name is Ivan Deshko" > hello.txt
+  146  git add hello.txt
+  147  git commit -m "add hello.txt"
+  148  git branch -M main
+  149  git push -u origin main
+  150  cd ~/devops
+  151  mkdir lab5
+  152  cd lab5
+  153  mkdir v1
+  154  cd v1
+  155  git clone https://github.com/ivaggn/devsopsProject.git
+  156  cd devsopsProject
+  157  git checkout -b ONE-V1
+  158  nano count1.sh
+  159  cat count1.sh
+  160  git add count1.sh
+  161  git commit -m "count1 echoes ONE(1), fixes #13"
+  162  git push origin ONE-V1
+  163  cd ~/devops/lab5
+  164  mkdir v2
+  165  cd v2
+  166  git clone https://github.com/ivaggn/devsopsProject.git
+  167  cd devsopsProject
+  168  git checkout -b ONE-V2
+  169  nano count1.sh
+  170  cat count1.sh
+  171  git add count1.sh
+  172  git commit -m "count2 echoes TWO(2), fixes #15"
+  173  git push origin TWO-V1
+  174  git add count2.sh
+  175  git commit -m "count2 echoes 2(TWO), fixes #16"
+  176  git push origin TWO-V2
+  177  git push origin ONE-V2
+  178  git commit --amend -m "count1 echoes 1(ONE), fixes #14"
+  179  git push --force origin ONE-V2
+  180  cd ~/devops/lab5
+  181  mkdir mergeTest
+  182  cd mergeTest
+  183  git clone https://github.com/ivaggn/devsopsProject.git
+  184  cd devsopsProject
+  185  git branch -a
+  186  git merge origin/ONE-V1
+  187  git merge origin/ONE-V2
+  188  nano count1.sh
+  189  git add count1.sh
+  190  git commit -m "Merge ONE-V2 into main, kept ONE-V1 version"
+  191  git push origin main
+  192  cd ~/devops/lab5
+  193  mkdir v1-2
+  194  cd v1-2
+  195  git clone https://github.com/ivaggn/devsopsProject.git
+  196  cd devsopsProject
+  197  git checkout -b TWO-V1
+  198  nano count2.sh
+  199  cat count2.sh
+  200  git add count2.sh
+  201  git commit -m "count2 echoes TWO(2), fixes #15"
+  202  git push origin TWO-V1
+  203  #cd ~/devops/lab5
+  204  cd ~/devops/lab5
+  205  mkdir v2-2
+  206  cd v2-2
+  207  git clone https://github.com/ivaggn/devsopsProject.git
+  208  cd devsopsProject
+  209  git checkout -b TWO-V2
+  210  nano count2.sh
+  211  cat count2.sh
+  212  git add count2.sh
+  213  git commit -m "count2 echoes 2(TWO), fixes #16"
+  214  git push origin TWO-V2
+  215  cd ~/devops/lab5/mergeTest/devsopsProject
+  216  git pull
+  217  nano count2.sh
+  218  cat count2.sh
+  219  git add count2.sh
+  220  git commit -m "count2 set to the TWO-V2 version 2(TWO) as the lab requires"
+  221  git push origin main
+  222  bash count1.sh
+  223  git log --oneline --graph --all
+  224  curl ifconfig.me
+  225  nano Lab5_data_file
+  226  mongosh "mongodb+srv://cluster0.4gikw4c.mongodb.net/" --apiVersion 1 --username x00228540_db_user
+  227  mkdir practice
+  228  cd ~p
+  229  cd /~p
+  230  cd practice
+  231  nano hello.sh
+  232  cat hello.sh
+  233  nano hello.sh
+  234  bash hello.sh
+  235  git init
+  236  git checkout -b main
+  237  git status
+  238  ./hello.sh
+  239  cd practice
+  240  ./hello.sh
+  241  chmod +x hello.sh
+  242  ./hello.sh
+  243  ls
+  244  cd day1
+  245  ls
+  246  ./hello.sh
+  247  git init
+  248  git config --global init.defaultBranch main
+  249  git status
+  250  git checkout-b main
+  251  git commit -m "commit"
+  252  git add .
+  253  git commit -m "commit"
+  254  git remote add origin https://github.com/ivaggn/devopspractice.git
+  255  git push
+  256  git push origin main
+  257  git branch -M main
+  258  git status
+  259  git remote add origin https://github.com/ivaggn/devopspractice.git
+  260  git add .
+  261  git push origin main
+  262  git status
+  263  git log --oneline 
+  264  git remote -v  
+  265  git push -u origin main
+  266  cd practice
+  267  cd day1
+  268  ls
+  269  cd devops
+  270  ls
+  271  mkdir checking
+  272  cd checking
+  273  git clone https://github.com/pearse1104/X00228540/blob/main/hello.txt
+  274  git clone git@github.com:pearse1104/X00228540.git
+  275  ls
+  276  git clone git@github.com:pearse1104/X00228540.git
+  277  ls ~/.ssh
+  278  ssh-keygen -t ed25519 -C "deshkoivan05@gmail.com"
+  279  cat ~/.ssh/id_ed25519.pub
+  280  ssh -T git@github.com
+  281  git clone git@github.com:pearse1104/X00228540.git
+  282  ls
+  283  cd X00228540
+  284  ls
+  285  ./hello.txt
+  286  chmod+x
+  287  chmod + x
+  288  chmod hello.txt
+  289  chmod+x hello.txt
+  290  chmod +x hello.txt
+  291  ./hello.txt
+  292  ./hello
+  293  ./hello.sh
+  294  ls
+  295  ./hello.txt
+  296  nano hello.txt
+  297  nano hello.sh
+  298  ./hello.sh
+  299  chmod +x hello.sh 
+  300  ./hello.sh
+  301  git add .
+  302  git commit -m "practicing if i can push and edit files"
+  303  git push
+  304  ls 
+  305  cd practice
+  306  ls
+  307  cd day1
+  308  ls
+  309  ./hello.sh
+  310  nano hello.sh
+  311  git commit -am "version2"
+  312  git push
+  313  nano hello.sh 
+  314  git commit -am "version3"
+  315  git push
+  316  ls
+  317  ssh-keygen -lf ~/.ssh/id_ed25519.pub
+  318  mkdir ca
+  319  cd cd
+  320  cd ca
+  321  git clone git@github.com:pearse1104/CA-MONDAY
+  322  gh auth status
+  323  gh auth login
+  324  git clone git@github.com:pearse1104/CA-MONDAY
+  325  git clone git@github.com:pearse1104/CA1-MONDAY
+  326  ls
+  327  cd CA1-MONDAY
+  328  ls
+  329  bash runme.sh
+  330  bash runme.txt
+  331  ls
+  332  nano me.txt
+  333  git init
+  334  git remote add origin https://github.com/ivaggn/devopsCA1.git
+  335  git status
+  336  git remote add origin https://github.com/ivaggn/devopsCA1.git
+  337  pwd
+  338  git remote add origin https://github.com/ivaggn/devopsCA1-x00228540.git
+  339  git config
+  340  cd ca
+  341  git remote add origin https://github.com/ivaggn/devopsCA1-x00228540.git
+  342  git init 
+  343  git remote add origin https://github.com/ivaggn/devopsCA1-x00228540.git
+  344  ls
+  345  mv me.txt ca
+  346  ls
+  347  cd ca
+  348  ls
+  349  mv ca me.txt
+  350  git clone git@github.com:pearse1104/CA1-MONDAY
+  351  cd ..
+  352  mkdir devops ca
+  353  mkdir devopsca
+  354  cd devopsca
+  355  git clone git@github.com:pearse1104/CA-MONDAY
+  356  git clone git@github.com:pearse1104/CA1-MONDAY
+  357  git remote add origin https://github.com/ivaggn/devopsCA1-x00228540.git
+  358  git init
+  359  git remote add origin https://github.com/ivaggn/devopsCA1-x00228540.git
+  360  bash runme.txt
+  361  ls
+  362  cd CA1-MONDAY
+  363  bash runme.txt
+  364  LS
+  365  ls
+  366  git add .
+  367  git commit -m "push"
+  368  git push
+  369  git remote add origin https://github.com/ivaggn/devopsCA1-x00228540.git
+  370  git remote add  https://github.com/ivaggn/devopsCA1-x00228540.git
+  371  git remote add https://github.com/ivaggn/devopsCA1-x00228540.git
+  372  git remote add main https://github.com/ivaggn/devopsCA1-x00228540.git
+  373  git add .
+  374  git commit -m "push"
+  375  git push 
+  376  ls
+  377  mkdir ca1
+  378  cd ca1
+  379  git init
+  380  git remote add origin https://github.com/ivaggn/devopsCA1.git
+  381  nano runme.txt
+  382  bash runme.txt
+  383  ls
+  384  git add .
+  385  git commit -m "push"
+  386  git push origin main
+  387  ls
+  388  mkdir ca1-q2
+  389  cd ca1-q2
+  390  git clone git@github.com:pearse1104/X00228540.git
+  391  nano runme.sh
+  392  bash runme.sh 
+  393  git add remote git@github.com:pearse1104/X00228540.git
+  394  git add remote -u git@github.com:pearse1104/X00228540.git
+  395  git init
+  396  git add remote -u git@github.com:pearse1104/X00228540.git
+  397  git add remote origin git@github.com:pearse1104/X00228540.git
+  398  git add remote second git@github.com:pearse1104/X00228540.git
+  399  git remote add second git@github.com:pearse1104/X00228540.git
+  400  git commit -m "push"
+  401  git push
+  402  git add .
+  403  git commit -m "push2"
+  404  git push
+  405  git push origin main
+  406  chmod +x
+  407  git push origin main
+  408  git push --force
+  409  git push --set-upstream second main
+  410  git pull
+  411  git push --force
+  412  git push --set-upstream second main
+  413  ls
+  414  cat me.txt
+  415  mkdir ca-1
+  416  cd ca-1
+  417  git init
+  418  git remote add git@github.com:pearse1104/X00228540.git
+  419  git remote add origin git@github.com:pearse1104/X00228540.git
+  420  git checkout -b ca1branch
+  421  git pull
+  422  ls
+  423  git clone git@github.com:pearse1104/X00228540.git
+  424  ls
+  425  cd x00228540
+  426  cd X00228540
+  427  ls
+  428  git pull
+  429  git statis
+  430  git status
+  431  git checkout -b ca1branch
+  432  ls
+  433  change me.txt
+  434  nano me.txt
+  435  git add .
+  436  fit commit -m "ca1ver2"
+  437  git commit -m "ca1ver2"
+  438  git push
+  439  mkdir cassandra 
+  440  cd cassandra
+  441  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  442  docker exec -it cassandra-lab cqlsh
+  443  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  444  deshkoivan05@cloudshell:~/cassandra$ docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  445  Unable to find image 'cassandra:latest' locally
+  446  latest: Pulling from library/cassandra
+  447  4097850b20b8: Pull complete 
+  448  df4ae4e12400: Pull complete 
+  449  37fb86c2a767: Pull complete 
+  450  4721a043a757: Pull complete 
+  451  d3f31ddf50ef: Pull complete 
+  452  45891e82debb: Pull complete 
+  453  5faca96e106c: Pull complete 
+  454  1f006a682a1c: Pull complete 
+  455  e8e9f73acd3e: Download complete 
+  456  881902b0d784: Download complete 
+  457  Digest: sha256:acd754f07c73f3a166bb477354b56ce9a05690c3e5e2aaacc1aab2afddba6436
+  458  Status: Downloaded newer image for cassandra:latest
+  459  d724c63eadf89fa9ebb2c3c9b82e16b4d4298d04e5065bd759bfb64f2734c13b
+  460  deshkoivan05@cloudshell:~/cassandra$ 
+  461  docker exec -it cassandra-lab cqlsh
+  462  Connection error: ('Unable to connect to any servers', {'127.0.0.1:9042': ConnectionRefusedError(111, "Tried connecting to [('127.0.0.1', 9042)]. Last error: Connection refused")})
+  463  deshkoivan05@cloudshell:~/cassandra$ docker exec -it cassandra-lab cqlsh
+  464  Connection error: ('Unable to connect to any servers', {'127.0.0.1:9042': ConnectionRefusedError(111, "Tried connecting to [('127.0.0.1', 9042)]. Last error: Connection refused")})
+  465  deshkoivan05@cloudshell:~/cassandra$ docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  466  docker: Error response from daemon: Conflict. The container name "/cassandra-lab" is already in use by container "d724c63eadf89fa9ebb2c3c9b82e16b4d4298d04e5065bd759bfb64f2734c13b". You have to remove (or rename) that container to be able to reuse that name.
+  467  Run 'docker run --help' for more information
+  468  deshkoiva
+  469  docker rm -f cassandra-lab
+  470  docker run -d --name ca2mongo -p 27017:27017 mongo:8.0 --replSet rs0
+  471  docker exec ca2mongo mongosh --quiet --eval "rs.initiate({ _id: 'rs0', members: [ { _id: 0, host: 'localhost:27017' } ] })"
+  472  mongosh --quiet --eval "db.hello().setName + ' ' + db.hello().isWritablePrimary"
+  473  ls *.js
+  474  docker run -d --name ca2mongo -p 27017:27017 mongo:8.0 --replSet rs0
+  475  docker start ca2mongo
+  476  mongosh --quiet --eval "db.hello().setName + ' ' + db.hello().isWritablePrimary"
+  477  clear
+  478  docker run -d --name ca2mongo -p 27017:27017 mongo:8.0 --replSet rs0
+  479  docker exec ca2mongo mongosh --quiet --eval "rs.initiate({ _id: 'rs0', members: [ { _id: 0, host: 'localhost:27017' } ] })"
+  480  mongosh --quiet "mongodb://localhost:27017" 01_create_database.js
+  481  mongosh --quiet "mongodb://localhost:27017" 02_create_indexes.js
+  482  mongosh --quiet "mongodb://localhost:27017" 03_insert_data.js
+  483  mongosh --quiet "mongodb://localhost:27017" 04_business_queries.js
+  484  mongosh --quiet "mongodb://localhost:27017" 05_booking_transaction.js
+  485  mongosh --quiet "mongodb://localhost:27017" 06_explain_indexes.js
+  486  clear
+  487  mongosh --quiet "mongodb://localhost:27017" 01_create_database.js
+  488  clear 
+  489  clear
+  490  mongosh --quiet "mongodb://localhost:27017" 01_create_database.js
+  491  mongosh --quiet "mongodb://localhost:27017" 02_create_indexes.js
+  492  mongosh --quiet "mongodb://localhost:27017" 03_insert_data.js
+  493  mongosh --quiet "mongodb://localhost:27017" 04_business_queries.js
+  494  clear
+  495  mongosh --quiet "mongodb://localhost:27017" 01_create_database.js
+  496  mongosh --quiet "mongodb://localhost:27017" 02_create_indexes.js
+  497  mongosh --quiet "mongodb://localhost:27017" 03_insert_data.js
+  498  mongosh --quiet "mongodb://localhost:27017" 04_business_queries.js
+  499  mongosh --quiet "mongodb://localhost:27017" 05_booking_transaction.js
+  500  mongosh --quiet "mongodb://localhost:27017" 06_explain_indexes.js
+  501  ls
+  502  mkdir devops
+  503  cd devops
+  504  mkdir lab9
+  505  cd lab 9
+  506  cd lab9
+  507  git init 
+  508  git status 
+  509  gh repo create lab9 --public  --source=. --remot=origin 
+  510  gh repo create lab9 --public  --source=. --remote=origin 
+  511  cat << 'EOF' > validate-data.sh
+#!/bin/bash
+
+name="$1"
+mobile="$2"
+
+if [ ${#name} -le 15 ] && [ ${#mobile} -le 10 ]; then
+  echo "PASS"
+else
+  echo "FAIL"
+fi
+EOF
+
+  512  ls
+  513  bash validate-data.sh "pearse mccarthy" "0831122334"
+  514  bash validate-data.sh "pearse mccarthy" "08311223342"
+  515  bash validate-data.sh "pearse mccarthya" "08311223342"
+  516  mkdir -p .github/workflows
+  517  nano .github/workflows/basictests.yml
+  518  git branch -M main
+  519  git add .
+  520  git commit -m "v1"
+  521  git push -u origin main
+  522  cat << 'EOF' > .github/workflows/basictests.yml
+name: Test Bash Script
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  lab9-basic-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Make script executable
+        run: chmod +x ./validate-data.sh
+
+      - name: Run and verify output
+        run: |
+          OUTPUT=$(bash validate-data.sh "pearse mccarthy" "0831122334")
+          echo "Script output was: $OUTPUT"
+          if [ "$OUTPUT" = "PASS" ]; then
+            echo "Test Passed!"
+          else
+            echo "Test Failed"
+            exit 1
+          fi
+
+          OUTPUT=$(bash validate-data.sh "pearse mccarthy" "08311223344")
+          echo "Script output was: $OUTPUT"
+          if [ "$OUTPUT" = "FAIL" ]; then
+            echo "Test Passed!"
+          else
+            echo "Test Failed"
+            exit 2
+          fi
+
+          OUTPUT=$(bash validate-data.sh "pearseT mccarthy" "0831122334")
+          echo "Script output was: $OUTPUT"
+          if [ "$OUTPUT" = "FAIL" ]; then
+            echo "Test Passed!"
+            exit 0
+          else
+            echo "Test Failed"
+            exit 3
+          fi
+EOF
+
+  523  git add .github/workflows/basictests.yml
+  524  git commit -m "fix basictests.yml"
+  525  git push origin main
+  526  git checkout -b test
+  527  sed -i 's/15/20/' validate-data.sh
+  528  cat validate-data.sh
+  529  git add validate-data.sh
+  530  git commit -m "max name 20"
+  531  git push -u origin test
+  532  cat << 'EOF' > .github/workflows/basictests.yml
+name: Test Bash Script
+
+on:
+  push:
+    branches:
+      - main
+      - test
+
+jobs:
+  lab9-basic-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Make script executable
+        run: chmod +x ./validate-data.sh
+
+      - name: Run and verify output
+        run: |
+          OUTPUT=$(bash validate-data.sh "pearse mccarthy" "0831122334")
+          echo "Script output was: $OUTPUT"
+          if [ "$OUTPUT" = "PASS" ]; then
+            echo "Test Passed!"
+          else
+            echo "Test Failed"
+            exit 1
+          fi
+
+          OUTPUT=$(bash validate-data.sh "pearse mccarthy" "08311223344")
+          echo "Script output was: $OUTPUT"
+          if [ "$OUTPUT" = "FAIL" ]; then
+            echo "Test Passed!"
+          else
+            echo "Test Failed"
+            exit 2
+          fi
+
+          OUTPUT=$(bash validate-data.sh "pearseT mccarthy" "0831122334")
+          echo "Script output was: $OUTPUT"
+          if [ "$OUTPUT" = "PASS" ]; then
+            echo "Test Passed!"
+            exit 0
+          else
+            echo "Test Failed"
+            exit 3
+          fi
+EOF
+
+  533  git add .github/workflows/basictests.yml
+  534  git commit -m "run action on main and test branches, update test 3 to PASS"
+  535  git push origin test
+  536  history > history.txt
